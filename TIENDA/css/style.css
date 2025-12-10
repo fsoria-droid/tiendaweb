@@ -1,0 +1,43 @@
+Scroll suave/
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* HERO con imagen de fondo */
+.hero {
+  position: relative;
+  height: 50vh; /* ajusta altura del hero */
+  background-image: url('../Img/fondo.png'); /* tu imagen de hero */
+  background-size: cover; /* hace que la imagen cubra todo el contenedor */
+  background-position: center center; /* centra la imagen */
+  background-repeat: no-repeat; /* evita repetición */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.hero h1 {
+  font-size: 3em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+  color:rgb(230, 188, 209);
+  /* sombra para mejorar legibilidad */
+}
+
+/* FOOTER */
+.footer {
+    background: #222222;
+    color: rgb(240, 231, 231);
+    text-align: center;
+    padding: 2rem;
+}
+
+.footer address {
+    font-style: normal;
+    margin-top: 1rem;
+}
+
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
